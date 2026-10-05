@@ -2,6 +2,8 @@
 import json
 from http.server import BaseHTTPRequestHandler, HTTPServer
 
+import utils.transport
+import utils.session
 class H(BaseHTTPRequestHandler):
     def log_message(self, *a): pass
     def do_POST(self):
